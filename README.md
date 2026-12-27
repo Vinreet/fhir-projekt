@@ -45,7 +45,6 @@ Das Notebook erstellt die Datenbank `data/fhir.db` selbst. / The notebook create
 ## Werkzeuge / Tools
 
 Python 3.11 (pandas), SQL (SQLite), Jupyter, VS Code, GitHub.
-Code und Texte sind mit Unterstützung eines KI-Assistenten (Claude) entstanden. / Code and texts were created with the help of an AI assistant (Claude).
 
 ## Datenquelle / Data source
 
